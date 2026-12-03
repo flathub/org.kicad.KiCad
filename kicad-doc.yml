@@ -131,8 +131,8 @@ modules:
       - --disable-rpath
     sources:
       - type: archive
-        url: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.8.tar.gz
-        sha256: 0968e2ac4cbd6f1fd85d3092aed66cd3c2d8ba4a5e2493d6e6c6cb0c431897d2
+        url: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
+        sha256: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
         x-checker-data:
           type: html
           url: https://cache.ruby-lang.org/pub/ruby/index.txt
@@ -170,8 +170,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/kicad/services/kicad-doc.git
-        commit: efa5960e3173ce3b40d0d219948c05692b48fc64
-        tag: 10.0.8-rc1
+        commit: 8acc762459ecfcebe33141d24afd7d37c8e843c4
+        tag: 10.0.9-rc1
         x-checker-data:
           is-important: true
           type: git
