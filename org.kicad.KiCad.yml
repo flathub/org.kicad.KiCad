@@ -346,7 +346,7 @@ modules:
       - type: git
         dest: kicad-git
         url: https://gitlab.com/kicad/code/kicad.git
-        commit: 53cc554eaf43444257155c934be4211a08f95fb8
+        commit: dcdc0f08d5825764805120878e3aee472b5d7b43
         tag: 10.0.9-rc1
         x-checker-data:
           is-main-source: true
