@@ -118,9 +118,9 @@ modules:
       - -DINSTALL_TEST_CASES=OFF
     sources:
       - type: git
-        commit: b8f597c677811d1f9f4d8a97f5ae2825c0353a42
+        commit: 83f9abe9477af36e4ca218e1468068aed052779f
         url: https://github.com/Open-Cascade-SAS/OCCT
-        tag: V8_0_1
+        tag: V8_0_2
         x-checker-data:
           type: git
           tag-pattern: ^V([\d_]+)$
@@ -134,8 +134,8 @@ modules:
       - /include
     sources:
       - type: archive
-        url: https://archives.boost.io/release/1.92.0/source/boost_1_92_0.tar.gz
-        sha256: c4a3b310ddd2472416e091067166b0713be97c63f38c212c484ada022fd296ce
+        url: https://archives.boost.io/release/1.93.0/source/boost_1_93_0.tar.gz
+        sha256: 63439228b95bae035ca1c61c3e30fce9d85ffd1adb3ccb759ef99f017b9aa9c2
         x-checker-data:
           type: html
           url: https://www.boost.org/feed/downloads.rss
@@ -150,8 +150,8 @@ modules:
       - --with-opengl
     sources:
       - type: git
-        commit: 6a42a4b999b127cf28a8b5fe686da6b8ca93a9b8
-        tag: v3.3.4
+        commit: 3b15d25144a3f20634b949222ac6e9972e98272c
+        tag: v3.4.0
         url: https://github.com/wxWidgets/wxWidgets
         x-checker-data:
           is-important: true
@@ -242,8 +242,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/protocolbuffers/protobuf.git
-        tag: v36.2
-        commit: 2c74169b34066ceb8ddb6b882fcb3fb32d737a55
+        tag: v37.0
+        commit: 0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3
         x-checker-data:
           type: git
           tag-pattern: ^v([\d\.]+)$
@@ -286,8 +286,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.freedesktop.org/poppler/poppler.git
-        commit: 2703be11769c1f86f4d0dc3b276ec94bba5ac6d3
-        tag: poppler-26.10.0
+        commit: 68d8cab99a4445b8064c406fef16457b79f1e4ff
+        tag: poppler-26.12.0
         x-checker-data:
           type: git
           tag-pattern: ^poppler-([\d\.]+)$

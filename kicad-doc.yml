@@ -48,8 +48,8 @@ modules:
       - '*'
     sources:
       - type: archive
-        url: https://cpan.metacpan.org/authors/id/E/ET/ETHER/YAML-Tiny-1.76.tar.gz
-        sha256: a8d584394cf069bf8f17cba3dd5099003b097fce316c31fb094f1b1c171c08a3
+        url: https://cpan.metacpan.org/authors/id/E/ET/ETHER/YAML-Tiny-1.77.tar.gz
+        sha256: be2be7de3eacc14a384958ea43a23366985447a5a47c5b4294c452771df1f7a3
         x-checker-data:
           type: json
           url: https://fastapi.metacpan.org/v1/download_url/YAML::Tiny
@@ -131,8 +131,8 @@ modules:
       - --disable-rpath
     sources:
       - type: archive
-        url: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.9.tar.gz
-        sha256: c35350682ff050b79702d57ade4516e7336063f510155d19fb2fb5b3f3909511
+        url: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
+        sha256: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
         x-checker-data:
           type: html
           url: https://cache.ruby-lang.org/pub/ruby/index.txt
