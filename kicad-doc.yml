@@ -48,8 +48,8 @@ modules:
       - '*'
     sources:
       - type: archive
-        url: https://cpan.metacpan.org/authors/id/E/ET/ETHER/YAML-Tiny-1.76.tar.gz
-        sha256: a8d584394cf069bf8f17cba3dd5099003b097fce316c31fb094f1b1c171c08a3
+        url: https://cpan.metacpan.org/authors/id/E/ET/ETHER/YAML-Tiny-1.77.tar.gz
+        sha256: be2be7de3eacc14a384958ea43a23366985447a5a47c5b4294c452771df1f7a3
         x-checker-data:
           type: json
           url: https://fastapi.metacpan.org/v1/download_url/YAML::Tiny
