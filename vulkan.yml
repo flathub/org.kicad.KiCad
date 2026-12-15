@@ -1,0 +1,27 @@
+name: vulkan
+modules:
+  - name: spirv-headers
+    buildsystem: cmake-ninja
+    sources:
+      - type: git
+        url: https://github.com/KhronosGroup/SPIRV-Headers.git
+        commit: 496543121ce6419f23d6fa5d7194ba66c36212d2
+        tag: vulkan-sdk-1.4.363.0
+  - name: spirv-tools
+    buildsystem: cmake-ninja
+    config-opts:
+      - DCMAKE_BUILD_TYPE=RelWithDebInfo
+    sources:
+      - type: git
+        url: https://github.com/KhronosGroup/SPIRV-Tools.git
+        commit: ef96ed763b43b59b33b31b362f09a02b729fa1c9
+        tag: vulkan-sdk-1.4.363.0
+  - name: glslang
+    buildsystem: clang-ninja
+    config-opts:
+      - DCMAKE_BUILD_TYPE=RelWithDebInfo
+    sources:
+      - type: git
+        url: https://github.com/KhronosGroup/glslang.git
+        commit: d1af4663be4afac702c852479b233a93272165b9
+        tag: 16.7.0

@@ -59,6 +59,8 @@ modules:
           type: git
           tag-pattern: ^([\d\.]+)$
 
+  - vulkan.yml
+
   - name: libXmu
     cleanup:
       - /include
