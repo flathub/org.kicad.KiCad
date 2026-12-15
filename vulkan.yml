@@ -17,7 +17,7 @@ modules:
         commit: ef96ed763b43b59b33b31b362f09a02b729fa1c9
         tag: vulkan-sdk-1.4.363.0
   - name: glslang
-    buildsystem: clang-ninja
+    buildsystem: cmake-ninja
     config-opts:
       - DCMAKE_BUILD_TYPE=RelWithDebInfo
     sources:
