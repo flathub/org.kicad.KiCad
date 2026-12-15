@@ -222,8 +222,8 @@ modules:
       - -DCMAKE_BUILD_TYPE=RelWithDebInfo
     sources:
       - type: git
-        commit: 49e408b3208bc3093757a1c2db938d3590f3f412
-        tag: v1.9.7
+        commit: 22ebbe6b04048de51b74d4735de48503f9f3a7b6
+        tag: v1.9.8
         url: https://github.com/libgit2/libgit2
         x-checker-data:
           type: git
@@ -346,14 +346,14 @@ modules:
       - type: git
         dest: kicad-git
         url: https://gitlab.com/kicad/code/kicad.git
-        commit: dcdc0f08d5825764805120878e3aee472b5d7b43
-        tag: 10.0.9-rc1
+        commit: 119962927dfe431dd4f1f5cd3bd637b726817410
+        tag: 11.0.0-rc1
         x-checker-data:
           is-main-source: true
           type: git
           tag-pattern: ^([\d\.]+-rc\d+)$
           versions:
-            <: 10.99.0
+            <: 11.99.0
       - type: script
         dest: flatpak-extra
         dest-filename: pip3
