@@ -59,6 +59,8 @@ modules:
           type: git
           tag-pattern: ^([\d\.]+)$
 
+  - vulkan.yml
+
   - name: libXmu
     cleanup:
       - /include
@@ -159,20 +161,6 @@ modules:
           tag-pattern: ^v([\d\.]+)$
 
   - python3-requests.yml
-  - python3-wxPython.yml
-
-  - name: swig
-    buildsystem: autotools
-    cleanup:
-      - /bin
-      - /share
-    sources:
-      - type: archive
-        url: https://sourceforge.net/projects/swig/files/swig/swig-4.4.1/swig-4.4.1.tar.gz
-        sha256: 40162a706c56f7592d08fd52ef5511cb7ac191f3593cf07306a0a554c6281fcf
-        # We don't check for new versions of swig anymore, because 4.5.x is
-        # causing build issues, and swig will not be needed anymore with
-        # KiCad 11.
 
   - name: ngspice
     cleanup:
@@ -222,8 +210,8 @@ modules:
       - -DCMAKE_BUILD_TYPE=RelWithDebInfo
     sources:
       - type: git
-        commit: 49e408b3208bc3093757a1c2db938d3590f3f412
-        tag: v1.9.7
+        commit: 22ebbe6b04048de51b74d4735de48503f9f3a7b6
+        tag: v1.9.8
         url: https://github.com/libgit2/libgit2
         x-checker-data:
           type: git
@@ -346,14 +334,14 @@ modules:
       - type: git
         dest: kicad-git
         url: https://gitlab.com/kicad/code/kicad.git
-        commit: dcdc0f08d5825764805120878e3aee472b5d7b43
-        tag: 10.0.9-rc1
+        commit: 119962927dfe431dd4f1f5cd3bd637b726817410
+        tag: 11.0.0-rc1
         x-checker-data:
           is-main-source: true
           type: git
           tag-pattern: ^([\d\.]+-rc\d+)$
           versions:
-            <: 10.99.0
+            <: 11.99.0
       - type: script
         dest: flatpak-extra
         dest-filename: pip3

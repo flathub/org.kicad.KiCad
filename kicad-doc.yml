@@ -48,8 +48,8 @@ modules:
       - '*'
     sources:
       - type: archive
-        url: https://cpan.metacpan.org/authors/id/E/ET/ETHER/YAML-Tiny-1.77.tar.gz
-        sha256: be2be7de3eacc14a384958ea43a23366985447a5a47c5b4294c452771df1f7a3
+        url: https://cpan.metacpan.org/authors/id/E/ET/ETHER/YAML-Tiny-1.78.tar.gz
+        sha256: b6675c2a8a07bc0e82e3b2626ceb17b55e1329f29802de7a5149dd26ab189eee
         x-checker-data:
           type: json
           url: https://fastapi.metacpan.org/v1/download_url/YAML::Tiny
@@ -170,11 +170,11 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/kicad/services/kicad-doc.git
-        commit: 8acc762459ecfcebe33141d24afd7d37c8e843c4
-        tag: 10.0.9-rc1
+        commit: 996984568a1d41a9dc78e323aefbde7c14f987d8
+        tag: 11.0.0-rc1
         x-checker-data:
           is-important: true
           type: git
           tag-pattern: ^([\d\.]+-rc\d+)$
           versions:
-            <: 10.99.0
+            <: 11.99.0
