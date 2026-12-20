@@ -1,4 +1,6 @@
 name: vulkan
+cleanup:
+  - '*'
 modules:
   - name: spirv-tools
     buildsystem: cmake-ninja
