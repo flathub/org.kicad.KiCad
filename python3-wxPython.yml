@@ -96,9 +96,11 @@ modules:
       - /bin
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/1d/2c/d37d8283387cf3a288300b7c5e2e84e754e4c6a91b6ff221591b5497baac/wxpython-4.4.0.tar.gz
-        sha256: 0495b4b2cbcf575c3e623ad8953118521a8df7a4e277111055936a331b0a5983
+        url: https://files.pythonhosted.org/packages/0b/a7/da0cde189c0764e33ddb9f326005596956855de90d889a8025d517396ab6/wxpython-4.3.2.tar.gz
+        sha256: 5531baa9344488a15081a6b2eaeb67af047d12a814cf657c082360ccc37204fb
         x-checker-data:
           is-important: true
           type: pypi
           name: wxPython
+          versions:
+            <: 4.4.0
