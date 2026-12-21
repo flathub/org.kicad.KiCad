@@ -222,12 +222,14 @@ modules:
       - -DCMAKE_BUILD_TYPE=RelWithDebInfo
     sources:
       - type: git
-        commit: 49e408b3208bc3093757a1c2db938d3590f3f412
-        tag: v1.9.7
+        commit: 22ebbe6b04048de51b74d4735de48503f9f3a7b6
+        tag: v1.9.8
         url: https://github.com/libgit2/libgit2
         x-checker-data:
           type: git
           tag-pattern: ^(v[\d\.]+)$
+          versions:
+            <: 2.0.0
 
   - name: protobuf
     buildsystem: cmake-ninja
@@ -242,8 +244,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/protocolbuffers/protobuf.git
-        tag: v37.0
-        commit: 0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3
+        tag: v37.1
+        commit: cd9ea386b0feb3983d4e9ea59bd5c07bd36f8183
         x-checker-data:
           type: git
           tag-pattern: ^v([\d\.]+)$
